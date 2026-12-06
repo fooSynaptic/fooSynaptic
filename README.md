@@ -1,57 +1,37 @@
-# Hi, I'm fooSynaptic
+[![Research Terrain by fooSynaptic. Open the interactive project map.](./profile/terrain.svg)](https://foosynaptic.github.io/)
 
-**ML engineer** focused on **LLM post-training**, **alignment / RL loops**, and **inference tooling** — the glue that turns research ideas into something you can run, measure, and ship.
+I’m **fooSynaptic**, a machine learning engineer based in Shanghai. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.
 
-I care about the assumptions under the code: simulation and tuning help, but they don't replace understanding the update rule.
+[Research Terrain](https://foosynaptic.github.io/) · [Field notes](https://foosynaptic.github.io/#notes) · [X @jiajia281088](https://x.com/jiajia281088)
 
----
+## [Choosing an LLM post-training strategy](https://foosynaptic.github.io/reports/infer-or-recall/)
 
-## Focus
+**421 training runs across five studies.** Can a model apply a rule to a new case? Can it recall a fact when the question changes? I compared LoRA and full fine-tuning on both tasks, then measured how often a single run met the accuracy target.
 
-- Post-training & optimization loops (GRPO / SAO-style asynchronous rollouts; one-factor ablation of RL mechanisms)
-- Fast inference paths when serving stacks lag research realities (PEFT / LoRA merge; prefix KV reuse)
-- Frontier model mechanisms (MLA, MoE, DSA, DSpark) as readable maps, not vibes
-- Practical OSS hygiene — know when a fix is already upstream before opening a PR
+On 1,024 facts taught four ways, lowering LoRA’s learning rate raised the number of runs reaching 99% accuracy from **3 of 8 to 6 of 8**. Full fine-tuning reached the target in **all 8**, at a higher compute cost.
 
-Languages I reach for most: **Python · C++ · Shell**
+[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Test rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
 
----
+## Selected work
 
-## Recently shipping
+- **[Single-rollout asynchronous optimization](https://github.com/fooSynaptic/Single-rollout-async-Optimization)** — I reproduced SAO on MATH with one rollout per prompt. [Follow the accuracy and reward curves](https://foosynaptic.github.io/?project=alignment#sao).
+- **[Policy lag in RL training](https://github.com/fooSynaptic/kimi3-align)** — Allowing four steps of lag raised throughput from 32.8 to 43.3 steps per hour. Accuracy on 256 held-out MATH problems fell from 78.1% to 75.0%.
+- **[LLM decisions in 12 ms](https://github.com/fooSynaptic/jev-any-llm)** — On AG News, a classifier at layer 8 of Qwen3.5-4B was 42.5× faster than free-text generation. [Compare speed and accuracy](https://foosynaptic.github.io/?project=inference#projects).
+- **[DeepSeek Mechanism Atlas](https://foosynaptic.github.io/deepseek-mechanism-atlas/)** — An illustrated guide to how DeepSeek models compress the KV cache, select context and predict multiple tokens.
+- **[Func-IGCI](https://foosynaptic.github.io/?project=causality#projects)** — When several causal graphs fit the same observations, what evidence lets us tell which variable causes the other?
 
-| Repo | What it is |
-|------|------------|
-| [**jev-any-llm**](https://github.com/fooSynaptic/jev-any-llm) | Wrap any instruct LLM into Jev-mode prediction — with KV-share branching so shared prefixes reuse one prefill |
-| [**kimi3-align**](https://github.com/fooSynaptic/kimi3-align) | Open one-factor ablation testbed for K3-style RL mechanisms on AReaL |
-| [**deepseek-mechanism-atlas**](https://github.com/fooSynaptic/deepseek-mechanism-atlas) | Bidirectional wiki + mdBook of DeepSeek V1→V4 mechanisms (MLA / MoE / DSA / DSpark). [Docs site](https://foosynaptic.github.io/deepseek-mechanism-atlas/) |
+## Merged upstream
 
-## Selected tools
+- [vLLM #62224](https://github.com/vllm-project/vllm/pull/62224) · [Co-author](https://github.com/vllm-project/vllm/commit/7dc1705433e01e5c465547234a0d908d74055756) — Apply text-only LoRA adapters to multimodal models.
+- [voicebox #955](https://github.com/jamiepine/voicebox/pull/955) — Encode voice prompts in inference mode.
+- [multitail #72](https://github.com/folkertvanheusden/multitail/pull/72) — Fold progress updates into training logs.
 
-| Repo | What it is |
-|------|------------|
-| [**peft-adapter-merger**](https://github.com/fooSynaptic/peft-adapter-merger) | Offline PEFT adapter → dense merge, for reliable inference when serving frameworks trail latest LoRA / PEFT |
-| [**Single-rollout-async-Optimization**](https://github.com/fooSynaptic/Single-rollout-async-Optimization) | Unofficial re-implementation of SAO (Single-rollout Asynchronous Optimization) |
-| [**upstream-fix-gate**](https://github.com/fooSynaptic/upstream-fix-gate) | GO/STOP gate before opening OSS PRs — detect fixes already shipped upstream via `gh` |
-| [**py_pcalg**](https://github.com/fooSynaptic/py_pcalg) | Lightweight PC algorithm for causal skeleton discovery — pip + CLI + graph viz |
+<details>
+<summary>More research and tools</summary>
 
-Older course / trial repos stay in the account for history; they are not what I am building toward now.
+- [peft-adapter-merger](https://github.com/fooSynaptic/peft-adapter-merger) — Merge LoRA adapters into deployable weights.
+- [embfree-rag](https://github.com/fooSynaptic/embfree-rag) — Retrieve Chinese transcript passages with TF-IDF.
+- [py_pcalg](https://github.com/fooSynaptic/py_pcalg) — Recover causal graph skeletons with the PC algorithm.
+- [upstream-fix-gate](https://github.com/fooSynaptic/upstream-fix-gate) — Check whether a proposed fix has already landed upstream.
 
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" />
-</p>
-
----
-
-## Motto
-
-**fooSynaptic** — *foo* as in `foo` / `bar`: learning means solving for the unknown; *Synaptic* for intelligence wired like synapses.
-
-## Contact
-
-- Blog: [foosynaptic.github.io](https://foosynaptic.github.io)
-- GitHub: [@fooSynaptic](https://github.com/fooSynaptic)
-
+</details>
