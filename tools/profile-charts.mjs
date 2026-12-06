@@ -39,6 +39,7 @@ function recall() {
   const names = ['LoRA · 8e−4','LoRA · 2e−4','Full-FT'];
   const count = (i,v) => runs[i].filter(n=>n>=v).length;
   assert.deepEqual(runs.map((_, i)=>count(i,99)), [3,6,8]);
+  assert.deepEqual(runs.map((_, i)=>count(i,100)), [1,1,8]);
   const x = v => pos(69+(v-95)*108);
   const y = n => 276-23*n;
   const body=[text(31,40,'How many runs meet the accuracy target?',27,ink,650),
@@ -52,18 +53,18 @@ function recall() {
   body.push(text(339,337,'Target accuracy',17,muted,500,'middle'));
   const css=[], duration='10s';
   // Interpolate in accuracy space, with an extended stop to read the reference result.
-  const times = [[0,95],[46,99],[67,99],[88,100],[100,100]];
+  const scale = Array.from({length:51},(_,i)=>(950+i)/10);
   const timeOf = v => v<=99 ? (v-95)*46/4 : 67+(v-99)*21;
   const animate = (cls, frames, timing='linear') => {
     css.push(`.${cls}{animation:${cls} ${duration} ${timing} infinite}@keyframes ${cls}{${frames}}`);
   };
-  const cursor = times.map(([t,v])=>t+'%{transform:translateX('+(x(v)-x(99))+'px)}').join('');
-  animate('cursor',cursor);
+  const cursor = scale.map(v=>pos(timeOf(v))+'%{transform:translateX('+pos(x(v)-x(99))+'px)}').join('');
+  animate('cursor',cursor,'step-end');
   const targetFrames = [];
   for(let n=950;n<=1000;n++){
     const v=n/10,cls='t'+n;
-    const a=n===950?0:timeOf(v-.05);
-    const b=n===1000?100:timeOf(v+.05);
+    const a=timeOf(v);
+    const b=n===1000?100:timeOf((n+1)/10);
     targetFrames.push(`<g class="${cls}" opacity="${n===990?1:0}">${text(671,101,v.toFixed(1)+'%',42,purple,650)}</g>`);
     animate(cls,(a?'0%{opacity:0}':'')+pos(a)+'%{opacity:1}'+pos(b)+'%{opacity:0}','step-end');
   }
@@ -76,7 +77,11 @@ function recall() {
     for(const v of thresholds) {
       const n=values.filter(k=>k>v).length;
       d+='H'+x(v)+'V'+y(n);
-      stops.push([timeOf(v),n]);
+    }
+    // Compute the readout from the exact displayed target, including 100.0%.
+    for(const v of scale) {
+      const n=count(i,v);
+      if (n!==stops.at(-1)[1]) stops.push([timeOf(v),n]);
     }
     d+='H609';
     body.push(path(d,c,4,'stroke-linejoin="round"'));
