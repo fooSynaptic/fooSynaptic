@@ -1,6 +1,6 @@
 [![Research Terrain by fooSynaptic. Open the interactive project map.](./profile/terrain.svg)](https://foosynaptic.github.io/)
 
-I’m **fooSynaptic**, a machine learning engineer based in Shanghai. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.
+I’m **fooSynaptic**, a machine learning engineer. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.
 
 [Research Terrain](https://foosynaptic.github.io/) · [Field notes](https://foosynaptic.github.io/#notes) · [X @jiajia281088](https://x.com/jiajia281088)
 
