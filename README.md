@@ -6,17 +6,34 @@ I’m **fooSynaptic**, a machine learning engineer based in Shanghai. I build LL
 
 ## [Choosing an LLM post-training strategy](https://foosynaptic.github.io/reports/infer-or-recall/)
 
-**421 training runs across five studies.** Can a model apply a rule to a new case? Can it recall a fact when the question changes? I compared LoRA and full fine-tuning on both tasks, then measured how often a single run met the accuracy target.
+**421 training runs across five studies.** I compared LoRA and full fine-tuning on rule transfer and fact recall. How often does one training run meet the target?
 
-On 1,024 facts taught four ways, lowering LoRA’s learning rate raised the number of runs reaching 99% accuracy from **3 of 8 to 6 of 8**. Full fine-tuning reached the target in **all 8**, at a higher compute cost.
+[![At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
 
 [Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Test rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
 
 ## Selected work
 
-- **[Single-rollout asynchronous optimization](https://github.com/fooSynaptic/Single-rollout-async-Optimization)** — I reproduced SAO on MATH with one rollout per prompt. [Follow the accuracy and reward curves](https://foosynaptic.github.io/?project=alignment#sao).
-- **[Policy lag in RL training](https://github.com/fooSynaptic/kimi3-align)** — Allowing four steps of lag raised throughput from 32.8 to 43.3 steps per hour. Accuracy on 256 held-out MATH problems fell from 78.1% to 75.0%.
-- **[LLM decisions in 12 ms](https://github.com/fooSynaptic/jev-any-llm)** — On AG News, a classifier at layer 8 of Qwen3.5-4B was 42.5× faster than free-text generation. [Compare speed and accuracy](https://foosynaptic.github.io/?project=inference#projects).
+### [Can one rollout per prompt sustain learning?](https://foosynaptic.github.io/?project=alignment#sao)
+
+I reproduced [SAO](https://github.com/fooSynaptic/Single-rollout-async-Optimization) on MATH. The original accuracy and reward curves alternate every ten seconds.
+
+[![Original MATH accuracy and reward over 1,000 steps. SAO reached 49.3% online accuracy over the final 50 steps. Open the interactive curves.](./profile/sao.svg)](https://foosynaptic.github.io/?project=alignment#sao)
+
+### [How much does policy lag cost?](https://github.com/fooSynaptic/kimi3-align)
+
+Four steps of lag increased throughput by 32% and reduced accuracy by 3.1 percentage points on 256 held-out MATH problems.
+
+[![Training reward for synchronous and asynchronous runs. The faint lines show all 200 updates, with a trailing 20-step mean overlaid.](./profile/policy-lag.svg)](https://foosynaptic.github.io/?project=alignment#kimi3-align)
+
+### [LLM decisions in 12 ms](https://github.com/fooSynaptic/jev-any-llm)
+
+On AG News, a trained layer-8 classifier made decisions **42.5× faster** than free-text generation.
+
+[![Decision latency fell from 511.05 ms to 12.04 ms and accuracy rose from 87.05% to 91.73%. Open the benchmark.](./profile/decision.svg)](https://foosynaptic.github.io/?project=inference#projects)
+
+### Architecture and causality
+
 - **[DeepSeek Mechanism Atlas](https://foosynaptic.github.io/deepseek-mechanism-atlas/)** — An illustrated guide to how DeepSeek models compress the KV cache, select context and predict multiple tokens.
 - **[Func-IGCI](https://foosynaptic.github.io/?project=causality#projects)** — When several causal graphs fit the same observations, what evidence lets us tell which variable causes the other?
 
