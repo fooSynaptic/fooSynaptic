@@ -70,101 +70,101 @@ text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 .y2{animation:y2 10s step-end infinite}@keyframes y2{0%{transform:translateY(0px)}}
 }
 </style>
-<rect width="898" height="354" x="1" y="1" fill="#fffefd" stroke="#dedce6" stroke-width="2" rx="16"/>
+<rect width="898" height="354" x="1" y="1" fill="#fffefd" stroke="#d8d2df" stroke-width="2" rx="16"/>
 <text x="31" y="40" font-size="27" fill="#1a1823" font-weight="650" text-anchor="start">How many runs meet the accuracy target?</text>
-<text x="31" y="68" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">1,024 facts  ·  Four training forms  ·  Eight paired runs</text>
+<text x="31" y="68" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">1,024 facts  ·  Four training forms  ·  Eight paired runs</text>
 <rect x="648" y="19" width="231" height="319" rx="12" fill="#f3f0f8"/>
-<text x="671" y="53" font-size="16" fill="#59566b" font-weight="650" text-anchor="start">ACCURACY TARGET</text>
-<path fill="none" stroke="#dedce6" stroke-width="1.6" d="M69 276H609" stroke-dasharray="4 5"/>
-<text x="50" y="282" font-size="17" fill="#59566b" font-weight="400" text-anchor="end">0/8</text>
-<path fill="none" stroke="#dedce6" stroke-width="1.6" d="M69 230H609" stroke-dasharray="4 5"/>
-<text x="50" y="236" font-size="17" fill="#59566b" font-weight="400" text-anchor="end">2/8</text>
-<path fill="none" stroke="#dedce6" stroke-width="1.6" d="M69 184H609" stroke-dasharray="4 5"/>
-<text x="50" y="190" font-size="17" fill="#59566b" font-weight="400" text-anchor="end">4/8</text>
-<path fill="none" stroke="#dedce6" stroke-width="1.6" d="M69 138H609" stroke-dasharray="4 5"/>
-<text x="50" y="144" font-size="17" fill="#59566b" font-weight="400" text-anchor="end">6/8</text>
-<path fill="none" stroke="#dedce6" stroke-width="1.6" d="M69 92H609" stroke-dasharray="4 5"/>
-<text x="50" y="98" font-size="17" fill="#59566b" font-weight="400" text-anchor="end">8/8</text>
-<text x="69" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">95%</text>
-<text x="177" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">96%</text>
-<text x="285" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">97%</text>
-<text x="393" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">98%</text>
-<text x="501" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">99%</text>
-<text x="609" y="306" font-size="17" fill="#59566b" font-weight="400" text-anchor="middle">100%</text>
-<text x="339" y="337" font-size="17" fill="#59566b" font-weight="500" text-anchor="middle">Target accuracy</text>
-<g class="t950" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.0%</text></g>
-<g class="t951" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.1%</text></g>
-<g class="t952" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.2%</text></g>
-<g class="t953" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.3%</text></g>
-<g class="t954" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.4%</text></g>
-<g class="t955" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.5%</text></g>
-<g class="t956" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.6%</text></g>
-<g class="t957" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.7%</text></g>
-<g class="t958" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.8%</text></g>
-<g class="t959" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">95.9%</text></g>
-<g class="t960" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.0%</text></g>
-<g class="t961" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.1%</text></g>
-<g class="t962" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.2%</text></g>
-<g class="t963" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.3%</text></g>
-<g class="t964" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.4%</text></g>
-<g class="t965" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.5%</text></g>
-<g class="t966" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.6%</text></g>
-<g class="t967" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.7%</text></g>
-<g class="t968" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.8%</text></g>
-<g class="t969" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">96.9%</text></g>
-<g class="t970" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.0%</text></g>
-<g class="t971" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.1%</text></g>
-<g class="t972" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.2%</text></g>
-<g class="t973" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.3%</text></g>
-<g class="t974" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.4%</text></g>
-<g class="t975" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.5%</text></g>
-<g class="t976" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.6%</text></g>
-<g class="t977" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.7%</text></g>
-<g class="t978" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.8%</text></g>
-<g class="t979" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">97.9%</text></g>
-<g class="t980" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.0%</text></g>
-<g class="t981" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.1%</text></g>
-<g class="t982" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.2%</text></g>
-<g class="t983" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.3%</text></g>
-<g class="t984" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.4%</text></g>
-<g class="t985" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.5%</text></g>
-<g class="t986" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.6%</text></g>
-<g class="t987" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.7%</text></g>
-<g class="t988" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.8%</text></g>
-<g class="t989" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">98.9%</text></g>
-<g class="t990" opacity="1"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.0%</text></g>
-<g class="t991" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.1%</text></g>
-<g class="t992" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.2%</text></g>
-<g class="t993" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.3%</text></g>
-<g class="t994" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.4%</text></g>
-<g class="t995" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.5%</text></g>
-<g class="t996" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.6%</text></g>
-<g class="t997" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.7%</text></g>
-<g class="t998" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.8%</text></g>
-<g class="t999" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">99.9%</text></g>
-<g class="t1000" opacity="0"><text x="671" y="101" font-size="42" fill="#6545b6" font-weight="650" text-anchor="start">100.0%</text></g>
+<text x="671" y="53" font-size="16" fill="#514e60" font-weight="650" text-anchor="start">ACCURACY TARGET</text>
+<path fill="none" stroke="#d8d2df" stroke-width="1.6" d="M69 276H609" stroke-dasharray="4 5"/>
+<text x="50" y="282" font-size="17" fill="#514e60" font-weight="400" text-anchor="end">0/8</text>
+<path fill="none" stroke="#d8d2df" stroke-width="1.6" d="M69 230H609" stroke-dasharray="4 5"/>
+<text x="50" y="236" font-size="17" fill="#514e60" font-weight="400" text-anchor="end">2/8</text>
+<path fill="none" stroke="#d8d2df" stroke-width="1.6" d="M69 184H609" stroke-dasharray="4 5"/>
+<text x="50" y="190" font-size="17" fill="#514e60" font-weight="400" text-anchor="end">4/8</text>
+<path fill="none" stroke="#d8d2df" stroke-width="1.6" d="M69 138H609" stroke-dasharray="4 5"/>
+<text x="50" y="144" font-size="17" fill="#514e60" font-weight="400" text-anchor="end">6/8</text>
+<path fill="none" stroke="#d8d2df" stroke-width="1.6" d="M69 92H609" stroke-dasharray="4 5"/>
+<text x="50" y="98" font-size="17" fill="#514e60" font-weight="400" text-anchor="end">8/8</text>
+<text x="69" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">95%</text>
+<text x="177" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">96%</text>
+<text x="285" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">97%</text>
+<text x="393" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">98%</text>
+<text x="501" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">99%</text>
+<text x="609" y="306" font-size="17" fill="#514e60" font-weight="400" text-anchor="middle">100%</text>
+<text x="339" y="337" font-size="17" fill="#514e60" font-weight="500" text-anchor="middle">Target accuracy</text>
+<g class="t950" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.0%</text></g>
+<g class="t951" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.1%</text></g>
+<g class="t952" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.2%</text></g>
+<g class="t953" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.3%</text></g>
+<g class="t954" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.4%</text></g>
+<g class="t955" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.5%</text></g>
+<g class="t956" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.6%</text></g>
+<g class="t957" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.7%</text></g>
+<g class="t958" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.8%</text></g>
+<g class="t959" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">95.9%</text></g>
+<g class="t960" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.0%</text></g>
+<g class="t961" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.1%</text></g>
+<g class="t962" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.2%</text></g>
+<g class="t963" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.3%</text></g>
+<g class="t964" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.4%</text></g>
+<g class="t965" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.5%</text></g>
+<g class="t966" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.6%</text></g>
+<g class="t967" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.7%</text></g>
+<g class="t968" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.8%</text></g>
+<g class="t969" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">96.9%</text></g>
+<g class="t970" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.0%</text></g>
+<g class="t971" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.1%</text></g>
+<g class="t972" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.2%</text></g>
+<g class="t973" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.3%</text></g>
+<g class="t974" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.4%</text></g>
+<g class="t975" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.5%</text></g>
+<g class="t976" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.6%</text></g>
+<g class="t977" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.7%</text></g>
+<g class="t978" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.8%</text></g>
+<g class="t979" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">97.9%</text></g>
+<g class="t980" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.0%</text></g>
+<g class="t981" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.1%</text></g>
+<g class="t982" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.2%</text></g>
+<g class="t983" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.3%</text></g>
+<g class="t984" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.4%</text></g>
+<g class="t985" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.5%</text></g>
+<g class="t986" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.6%</text></g>
+<g class="t987" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.7%</text></g>
+<g class="t988" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.8%</text></g>
+<g class="t989" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">98.9%</text></g>
+<g class="t990" opacity="1"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.0%</text></g>
+<g class="t991" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.1%</text></g>
+<g class="t992" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.2%</text></g>
+<g class="t993" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.3%</text></g>
+<g class="t994" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.4%</text></g>
+<g class="t995" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.5%</text></g>
+<g class="t996" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.6%</text></g>
+<g class="t997" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.7%</text></g>
+<g class="t998" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.8%</text></g>
+<g class="t999" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">99.9%</text></g>
+<g class="t1000" opacity="0"><text x="671" y="101" font-size="42" fill="#6240af" font-weight="650" text-anchor="start">100.0%</text></g>
 <path fill="none" stroke="#dcd6e8" stroke-width="1.5" d="M671 119H856" />
 <g class="cursor"><path fill="none" stroke="#847a9d" stroke-width="2" d="M501 85V277" stroke-dasharray="5 5"/></g>
-<path fill="none" stroke="#6545b6" stroke-width="4" d="M69 207H568.57V230H607.242V253H609" stroke-linejoin="round"/>
-<circle cx="678" cy="155" r="6" fill="#6545b6"/>
+<path fill="none" stroke="#6240af" stroke-width="4" d="M69 207H568.57V230H607.242V253H609" stroke-linejoin="round"/>
+<circle cx="678" cy="155" r="6" fill="#6240af"/>
 <text x="696" y="161" font-size="19" fill="#1a1823" font-weight="600" text-anchor="start">LoRA · 8e−4</text>
-<g class="counter0x3" opacity="1"><text x="853" y="161" font-size="21" fill="#6545b6" font-weight="700" text-anchor="end">3/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter0x2" opacity="0"><text x="853" y="161" font-size="21" fill="#6545b6" font-weight="700" text-anchor="end">2/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter0x1" opacity="0"><text x="853" y="161" font-size="21" fill="#6545b6" font-weight="700" text-anchor="end">1/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6545b6"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="cursor"><g class="y0"><circle cx="501" cy="207" r="6.5" stroke="#6545b6" fill="white" stroke-width="4"/></g></g>
-<path fill="none" stroke="#007c72" stroke-width="4" d="M69 115H310.172V138H535.172V161H580.875V184H589.664V207H591.422V230H603.727V253H609" stroke-linejoin="round"/>
-<circle cx="678" cy="223" r="6" fill="#007c72"/>
+<g class="counter0x3" opacity="1"><text x="853" y="161" font-size="21" fill="#6240af" font-weight="700" text-anchor="end">3/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter0x2" opacity="0"><text x="853" y="161" font-size="21" fill="#6240af" font-weight="700" text-anchor="end">2/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter0x1" opacity="0"><text x="853" y="161" font-size="21" fill="#6240af" font-weight="700" text-anchor="end">1/8</text><rect x="673" y="173" width="14" height="11" rx="2" fill="#6240af"/><rect x="691" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="709" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="173" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="cursor"><g class="y0"><circle cx="501" cy="207" r="6.5" stroke="#6240af" fill="white" stroke-width="4"/></g></g>
+<path fill="none" stroke="#08726b" stroke-width="4" d="M69 115H310.172V138H535.172V161H580.875V184H589.664V207H591.422V230H603.727V253H609" stroke-linejoin="round"/>
+<circle cx="678" cy="223" r="6" fill="#08726b"/>
 <text x="696" y="229" font-size="19" fill="#1a1823" font-weight="600" text-anchor="start">LoRA · 2e−4</text>
-<g class="counter1x7" opacity="0"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">7/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter1x6" opacity="1"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">6/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter1x5" opacity="0"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">5/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter1x4" opacity="0"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">4/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter1x2" opacity="0"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">2/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="counter1x1" opacity="0"><text x="853" y="229" font-size="21" fill="#007c72" font-weight="700" text-anchor="end">1/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#007c72"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
-<g class="cursor"><g class="y1"><circle cx="501" cy="138" r="6.5" stroke="#007c72" fill="white" stroke-width="4"/></g></g>
-<path fill="none" stroke="#b74820" stroke-width="4" d="M69 92H609" stroke-linejoin="round"/>
-<circle cx="678" cy="291" r="6" fill="#b74820"/>
+<g class="counter1x7" opacity="0"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">7/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter1x6" opacity="1"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">6/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter1x5" opacity="0"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">5/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter1x4" opacity="0"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">4/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter1x2" opacity="0"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">2/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="counter1x1" opacity="0"><text x="853" y="229" font-size="21" fill="#08726b" font-weight="700" text-anchor="end">1/8</text><rect x="673" y="241" width="14" height="11" rx="2" fill="#08726b"/><rect x="691" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="709" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="727" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="745" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="763" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="781" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/><rect x="799" y="241" width="14" height="11" rx="2" fill="#dfdbe8"/></g>
+<g class="cursor"><g class="y1"><circle cx="501" cy="138" r="6.5" stroke="#08726b" fill="white" stroke-width="4"/></g></g>
+<path fill="none" stroke="#ad4222" stroke-width="4" d="M69 92H609" stroke-linejoin="round"/>
+<circle cx="678" cy="291" r="6" fill="#ad4222"/>
 <text x="696" y="297" font-size="19" fill="#1a1823" font-weight="600" text-anchor="start">Full-FT</text>
-<g class="counter2x8" opacity="1"><text x="853" y="297" font-size="21" fill="#b74820" font-weight="700" text-anchor="end">8/8</text><rect x="673" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="691" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="709" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="727" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="745" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="763" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="781" y="309" width="14" height="11" rx="2" fill="#b74820"/><rect x="799" y="309" width="14" height="11" rx="2" fill="#b74820"/></g>
-<g class="cursor"><g class="y2"><circle cx="501" cy="92" r="6.5" stroke="#b74820" fill="white" stroke-width="4"/></g></g>
+<g class="counter2x8" opacity="1"><text x="853" y="297" font-size="21" fill="#ad4222" font-weight="700" text-anchor="end">8/8</text><rect x="673" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="691" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="709" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="727" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="745" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="763" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="781" y="309" width="14" height="11" rx="2" fill="#ad4222"/><rect x="799" y="309" width="14" height="11" rx="2" fill="#ad4222"/></g>
+<g class="cursor"><g class="y2"><circle cx="501" cy="92" r="6.5" stroke="#ad4222" fill="white" stroke-width="4"/></g></g>
 </svg>

@@ -6,21 +6,21 @@ text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 .bar{animation:grow 6s ease-in-out infinite}@keyframes grow{0%{transform:scaleX(0)}34%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
 }
 </style>
-<rect width="898" height="220" x="1" y="1" fill="#fffefd" stroke="#dedce6" stroke-width="2" rx="16"/>
+<rect width="898" height="220" x="1" y="1" fill="#fffefd" stroke="#d8d2df" stroke-width="2" rx="16"/>
 <text x="31" y="40" font-size="27" fill="#1a1823" font-weight="650" text-anchor="start">LLM decisions on AG News</text>
-<text x="31" y="69" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">Qwen3.5-4B  ·  Free-text generation vs. a trained layer-8 classifier</text>
+<text x="31" y="69" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Qwen3.5-4B  ·  Free-text generation vs. a trained layer-8 classifier</text>
 <text x="33" y="111" font-size="21" fill="#1a1823" font-weight="650" text-anchor="start">Latency</text>
-<text x="33" y="149" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">Free text</text>
-<rect x="129" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 135)"><rect class="bar" width="189.678" height="16" rx="2" fill="#6545b6"/></g>
+<text x="33" y="149" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Free text</text>
+<rect x="129" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 135)"><rect class="bar" width="189.678" height="16" rx="2" fill="#6240af"/></g>
 <text x="434" y="149" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">511.05 ms</text>
-<text x="33" y="191" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">Layer 8</text>
-<rect x="129" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 177)"><rect class="bar" width="4.469" height="16" rx="2" fill="#007c72"/></g>
+<text x="33" y="191" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Layer 8</text>
+<rect x="129" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 177)"><rect class="bar" width="4.469" height="16" rx="2" fill="#08726b"/></g>
 <text x="434" y="191" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">12.04 ms</text>
 <text x="468" y="111" font-size="21" fill="#1a1823" font-weight="650" text-anchor="start">Accuracy</text>
-<text x="468" y="149" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">Free text</text>
-<rect x="564" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 135)"><rect class="bar" width="168.006" height="16" rx="2" fill="#6545b6"/></g>
+<text x="468" y="149" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Free text</text>
+<rect x="564" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 135)"><rect class="bar" width="168.006" height="16" rx="2" fill="#6240af"/></g>
 <text x="869" y="149" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">87.05%</text>
-<text x="468" y="191" font-size="18" fill="#59566b" font-weight="400" text-anchor="start">Layer 8</text>
-<rect x="564" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 177)"><rect class="bar" width="177.039" height="16" rx="2" fill="#007c72"/></g>
+<text x="468" y="191" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Layer 8</text>
+<rect x="564" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 177)"><rect class="bar" width="177.039" height="16" rx="2" fill="#08726b"/></g>
 <text x="869" y="191" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">91.73%</text>
 </svg>

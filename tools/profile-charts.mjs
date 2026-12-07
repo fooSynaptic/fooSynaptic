@@ -9,8 +9,8 @@ assert(src, 'Provide the path to the portfolio directory on the website source b
 const html = readFileSync(join(src, 'index.html'), 'utf8');
 const asset = name => readFileSync(join(src, 'assets/terrain', name));
 const series = id => JSON.parse(html.split(`id="${id}" type="application/json">`)[1].split('</script>')[0]);
-const [purple, teal, rust] = ['#6545b6', '#007c72', '#b74820'];
-const ink = '#1a1823', muted = '#59566b', grid = '#dedce6';
+const [purple, teal, rust] = ['#6240af', '#08726b', '#ad4222'];
+const ink = '#1a1823', muted = '#514e60', grid = '#d8d2df';
 const palette = [purple, teal, rust];
 const pos = n => +n.toFixed(3);
 const text = (x, y, value, size=19, color=ink, weight=400, anchor='start') =>

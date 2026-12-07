@@ -37,6 +37,7 @@
 <text x="41" y="173" fill="#1a1823" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="102" letter-spacing="-6.3">Research</text>
 <text x="44" y="269" fill="#6142b3" font-family="Georgia,Times New Roman,serif" font-style="italic" font-size="118" letter-spacing="-7">Terrain.</text>
 <g transform="translate(489 -2) scale(.795)">
+<g style="filter:hue-rotate(133deg) saturate(.88) contrast(1.12)">
 <g transform="translate(360 77)"><use xlink:href="#tile" fill="#51694f"/><path d="M-5.5 0.7l3-2M-4.6 -1.9l3-2M-10.2 -5l3-2" stroke="#879a74" fill="none"/></g>
 <g transform="translate(389.5 91.8)"><use xlink:href="#tile" fill="#5e7255"/><path d="M7.5 -3.1l3-2M-9.9 -2.5l3-2M-2.2 -2.1l3-2" stroke="#879a74" fill="none"/></g>
 <g transform="translate(330.5 91.8)"><use xlink:href="#tile" fill="#5e7255"/><path d="M-0.8 -3.2l3-2M0.9 1.1l3-2M-6.9 -3.2l3-2" stroke="#879a74" fill="none"/></g>
@@ -220,6 +221,7 @@
 <g transform="translate(537 165.8)"><use xlink:href="#cube"/><path d="M-10-14 0-30 10-14" stroke="#eac384" stroke-width="3" fill="none"/><path d="M-14-18h8v8h-8zM-4-34h8v8h-8zM6-18h8v8H6z" fill="#ffe3a6"/></g>
 <g transform="translate(330.5 299)"><use xlink:href="#cube" transform="scale(1.4)"/><use xlink:href="#cube" y="-12"/><use xlink:href="#cube" transform="translate(0 -22) scale(.68)"/></g>
 <g class="runner" transform="translate(183 165.8)"><ellipse rx="10" ry="4" fill="#293b31" opacity=".7"/><g class="sprite"><path fill="#3c3442" d="M-10-24h20v22h-20Z"/><path fill="#ffab9b" d="M-9-24h18v7H-9z"/><path fill="#fff6de" d="M-6-16H7v5H-6z"/><path fill="#283d3e" d="M2-16h3v4H2z"/><path fill="#ffd181" d="M-8-10H8v6H-8z"/><path fill="#513b43" d="M-8-4h5v5h-5zM3-4h5v5H3z"/></g></g>
+</g>
 <g transform="translate(330.5 33)"><path d="M0 34l0 29" stroke="#6142b3" stroke-width="2"/><rect x="-83" y="0" width="166" height="34" rx="4" fill="#6142b3" stroke="#6142b3"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="white">Post-training</text></g>
 <g transform="translate(537 73)"><path d="M0 34l0 25" stroke="#92889c" stroke-width="2"/><rect x="-62.5" y="0" width="125" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Causality</text></g>
 <g transform="translate(618 157)"><path d="M0 34l-22 24" stroke="#92889c" stroke-width="2"/><rect x="-66" y="0" width="132" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Inference</text></g>

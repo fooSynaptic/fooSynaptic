@@ -6,36 +6,36 @@ I’m **fooSynaptic**, a machine learning engineer. I build LLM post-training pi
 
 ## [Choosing an LLM post-training strategy](https://foosynaptic.github.io/reports/infer-or-recall/)
 
-**421 training runs across five studies.** I compared LoRA and full fine-tuning on rule transfer and fact recall. How often does one training run meet the target?
+Can a model apply a rule to a new case, or must it recall a fact? Across **421 training runs in five studies**, I compared how reliably LoRA and full fine-tuning succeed on the first run.
 
-[![At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
+[![At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/?project=alignment#reliability-curve)
 
-[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Test rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
+[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Explore rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
 
 ## Selected work
 
 ### [Can one rollout per prompt sustain learning?](https://foosynaptic.github.io/?project=alignment#sao)
 
-I reproduced [SAO](https://github.com/fooSynaptic/Single-rollout-async-Optimization) on MATH. The original accuracy and reward curves alternate every ten seconds.
+I reproduced [Single-rollout Asynchronous Optimization (SAO)](https://github.com/fooSynaptic/Single-rollout-async-Optimization) on MATH. Over the last 50 steps, SAO averaged **49.3% online accuracy**, compared with 43.5% for single-rollout DIS and 10.5% for the running-mean baseline.
 
 [![Original MATH accuracy and reward over 1,000 steps. SAO reached 49.3% online accuracy over the final 50 steps. Open the interactive curves.](./profile/sao.svg)](https://foosynaptic.github.io/?project=alignment#sao)
 
-### [How much does policy lag cost?](https://github.com/fooSynaptic/kimi3-align)
+### [How does policy lag affect RL training?](https://foosynaptic.github.io/?project=alignment#kimi3-align)
 
-Four steps of lag increased throughput by 32% and reduced accuracy by 3.1 percentage points on 256 held-out MATH problems.
+In [kimi3-align](https://github.com/fooSynaptic/kimi3-align), four steps of policy lag raised throughput by **32%**. Accuracy on 256 held-out MATH problems fell from 78.1% to 75.0%.
 
 [![Training reward for synchronous and asynchronous runs. The faint lines show all 200 updates, with a trailing 20-step mean overlaid.](./profile/policy-lag.svg)](https://foosynaptic.github.io/?project=alignment#kimi3-align)
 
-### [LLM decisions in 12 ms](https://github.com/fooSynaptic/jev-any-llm)
+### [LLM decisions in 12 ms](https://foosynaptic.github.io/?project=inference#projects)
 
-On AG News, a trained layer-8 classifier made decisions **42.5× faster** than free-text generation.
+With [jev-any-llm](https://github.com/fooSynaptic/jev-any-llm), a trained layer-8 classifier made decisions **42.5× faster** than free-text generation on AG News. Accuracy rose from 87.05% to 91.73%.
 
 [![Decision latency fell from 511.05 ms to 12.04 ms and accuracy rose from 87.05% to 91.73%. Open the benchmark.](./profile/decision.svg)](https://foosynaptic.github.io/?project=inference#projects)
 
 ### Architecture and causality
 
-- **[DeepSeek Mechanism Atlas](https://foosynaptic.github.io/deepseek-mechanism-atlas/)** — An illustrated guide to how DeepSeek models compress the KV cache, select context and predict multiple tokens.
-- **[Func-IGCI](https://foosynaptic.github.io/?project=causality#projects)** — When several causal graphs fit the same observations, what evidence lets us tell which variable causes the other?
+- **[DeepSeek Mechanism Atlas](https://foosynaptic.github.io/?project=mechanisms#projects)** — Explore KV compression, sparse attention and speculative decoding in the [illustrated guide](https://foosynaptic.github.io/deepseek-mechanism-atlas/).
+- **[Func-IGCI](https://foosynaptic.github.io/?project=causality#projects)** — When can we infer causal direction? Func-IG-CELICI identified the direction correctly in 84% of 1,200 held-out pairs across four benchmarks.
 
 ## Merged upstream
 
