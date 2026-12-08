@@ -9,7 +9,7 @@ assert(src, 'Provide the path to the portfolio directory on the website source b
 const html = readFileSync(join(src, 'index.html'), 'utf8');
 const asset = name => readFileSync(join(src, 'assets/terrain', name));
 const series = id => JSON.parse(html.split(`id="${id}" type="application/json">`)[1].split('</script>')[0]);
-const [purple, teal, rust] = ['#6240af', '#08726b', '#ad4222'];
+const [purple, teal, rust] = ['#6142b3', '#08726b', '#ad4222'];
 const ink = '#1a1823', muted = '#514e60', grid = '#d8d2df';
 const palette = [purple, teal, rust];
 const pos = n => +n.toFixed(3);
@@ -18,17 +18,64 @@ const text = (x, y, value, size=19, color=ink, weight=400, anchor='start') =>
 const path = (d, stroke, width, attrs='') =>
   `<path fill="none" stroke="${stroke}" stroke-width="${width}" d="${d}" ${attrs}/>`;
 const dot = (x,y,c,r=6) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+// GitHub strips custom README background styles. Keep the heading and graph
+// on the same Paper surface, with live Markdown links outside the image.
+const paper = readFileSync(join(src, 'css/paper.css'), 'utf8').match(/--site-bg:\s*(#[a-f\d]{6})/i)[1];
+const projects = {
+  reliability: {
+    label: 'INFER OR RECALL?  /  POST-TRAINING',
+    heading: 'Choosing an LLM post-training strategy',
+    summary: [
+      'Can a model apply a rule to a new case, or must it recall a fact? I compared LoRA',
+      'and full fine-tuning across 421 original runs and 8 follow-up runs.'
+    ]
+  },
+  sao: {
+    label: 'SAO  /  ASYNCHRONOUS RL',
+    heading: 'Can one rollout per prompt sustain learning?',
+    summary: [
+      'I reproduced SAO on MATH. Over the last 50 steps, online accuracy averaged',
+      '49.3% for SAO, 43.5% for single-rollout DIS and 10.5% for the running mean.'
+    ]
+  },
+  'policy-lag': {
+    label: 'KIMI3-ALIGN  /  ASYNCHRONOUS RL',
+    heading: 'How does policy lag affect RL training?',
+    summary: [
+      'Four steps of policy lag raised throughput by 32%. On 256 held-out MATH',
+      'problems, accuracy fell from 78.1% to 75.0%.'
+    ]
+  },
+  decision: {
+    label: 'JEV-ANY-LLM  /  INFERENCE',
+    heading: 'LLM decisions in 12 ms',
+    summary: [
+      'On AG News, a trained layer-8 classifier made decisions 42.5× faster than',
+      'free-text generation. Accuracy rose from 87.05% to 91.73%.'
+    ]
+  }
+};
+
 function card(file, h, title, description, body, animation, w=900) {
-  const result = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc">
-<title id="title">${title}</title><desc id="desc">${description}</desc>
+  const {label, heading, summary} = projects[file];
+  const inset = 28, top = 171, scale = (900 - 2*inset)/w;
+  const height = Math.ceil(top + scale*h + inset);
+  const result = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="${height}" viewBox="0 0 900 ${height}" role="img" aria-labelledby="title desc">
+<title id="title">${heading}</title><desc id="desc">${summary.join(" ")} ${title}. ${description}</desc>
 <style>
 text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:no-preference){
 ${animation}
 }
 </style>
-<rect width="${w-2}" height="${h-2}" x="1" y="1" fill="#fffefd" stroke="${grid}" stroke-width="2" rx="16"/>
+<rect width="900" height="${height}" fill="${paper}" rx="14"/>
+<text x="31" y="38" font-size="15" font-weight="700" fill="${purple}" letter-spacing="1.3">${label}</text>
+<text x="29" y="82" font-size="37" letter-spacing="-.8" style="font-family:Georgia,'Times New Roman',serif" fill="${ink}">${heading}</text>
+${summary.map((line, i) => text(31, 118 + i*29, line, 21)).join('\n')}
+<g transform="translate(${inset} ${top}) scale(${scale})">
+<rect width="${w}" height="${h}" fill="#fff" stroke="${grid}" stroke-width="${1/scale}" rx="${10/scale}"/>
 ${body.join('\n')}
+</g>
 </svg>\n`;
   writeFileSync(new URL('../profile/'+file+'.svg',import.meta.url),result);
 }

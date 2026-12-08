@@ -1,36 +1,24 @@
-[![Research Terrain by fooSynaptic. Open the interactive project map.](./profile/terrain.svg)](https://foosynaptic.github.io/)
-
-I’m **fooSynaptic**, a machine learning engineer. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.
+[![Research Terrain. I’m fooSynaptic, a machine learning engineer. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.](./profile/terrain.svg)](https://foosynaptic.github.io/)
 
 [Research Terrain](https://foosynaptic.github.io/) · [Field notes](https://foosynaptic.github.io/#notes) · [X @jiajia281088](https://x.com/jiajia281088)
 
-## [Choosing an LLM post-training strategy](https://foosynaptic.github.io/reports/infer-or-recall/)
+[![Choosing an LLM post-training strategy. I compared LoRA and full fine-tuning across 421 original runs and 8 follow-up runs. At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/?project=alignment#reliability-curve)
 
-Can a model apply a rule to a new case, or must it recall a fact? Across **421 training runs in five studies**, I compared how reliably LoRA and full fine-tuning succeed on the first run.
-
-[![At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/?project=alignment#reliability-curve)
-
-[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Explore rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
+[Read the report](https://foosynaptic.github.io/reports/infer-or-recall/) · [Individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
 
 ## Selected work
 
-### [Can one rollout per prompt sustain learning?](https://foosynaptic.github.io/?project=alignment#sao)
+[![Can one rollout per prompt sustain learning? Original MATH accuracy and reward over 1,000 steps. SAO averaged 49.3% online accuracy over the final 50 steps, versus 43.5% for DIS and 10.5% for the running mean.](./profile/sao.svg)](https://foosynaptic.github.io/?project=alignment#sao)
 
-I reproduced [Single-rollout Asynchronous Optimization (SAO)](https://github.com/fooSynaptic/Single-rollout-async-Optimization) on MATH. Over the last 50 steps, SAO averaged **49.3% online accuracy**, compared with 43.5% for single-rollout DIS and 10.5% for the running-mean baseline.
+[Single-rollout Asynchronous Optimization](https://github.com/fooSynaptic/Single-rollout-async-Optimization) · [Interactive curves](https://foosynaptic.github.io/?project=alignment#sao)
 
-[![Original MATH accuracy and reward over 1,000 steps. SAO reached 49.3% online accuracy over the final 50 steps. Open the interactive curves.](./profile/sao.svg)](https://foosynaptic.github.io/?project=alignment#sao)
+[![How does policy lag affect RL training? Four steps of lag raised throughput by 32% while accuracy fell from 78.1% to 75.0% on 256 MATH problems. The chart shows 200 updates and the trailing 20-step mean.](./profile/policy-lag.svg)](https://foosynaptic.github.io/?project=alignment#kimi3-align)
 
-### [How does policy lag affect RL training?](https://foosynaptic.github.io/?project=alignment#kimi3-align)
+[kimi3-align](https://github.com/fooSynaptic/kimi3-align) · [Compare training runs](https://foosynaptic.github.io/?project=alignment#kimi3-align)
 
-In [kimi3-align](https://github.com/fooSynaptic/kimi3-align), four steps of policy lag raised throughput by **32%**. Accuracy on 256 held-out MATH problems fell from 78.1% to 75.0%.
+[![LLM decisions in 12 ms. On AG News, the layer-8 classifier was 42.5× faster than free-text generation. Latency fell from 511.05 ms to 12.04 ms and accuracy rose from 87.05% to 91.73%.](./profile/decision.svg)](https://foosynaptic.github.io/?project=inference#projects)
 
-[![Training reward for synchronous and asynchronous runs. The faint lines show all 200 updates, with a trailing 20-step mean overlaid.](./profile/policy-lag.svg)](https://foosynaptic.github.io/?project=alignment#kimi3-align)
-
-### [LLM decisions in 12 ms](https://foosynaptic.github.io/?project=inference#projects)
-
-With [jev-any-llm](https://github.com/fooSynaptic/jev-any-llm), a trained layer-8 classifier made decisions **42.5× faster** than free-text generation on AG News. Accuracy rose from 87.05% to 91.73%.
-
-[![Decision latency fell from 511.05 ms to 12.04 ms and accuracy rose from 87.05% to 91.73%. Open the benchmark.](./profile/decision.svg)](https://foosynaptic.github.io/?project=inference#projects)
+[jev-any-llm](https://github.com/fooSynaptic/jev-any-llm) · [Decision benchmarks](https://foosynaptic.github.io/?project=inference#projects)
 
 ### Architecture and causality
 

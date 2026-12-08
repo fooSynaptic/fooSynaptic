@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="338" viewBox="0 0 1120 338" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="458" viewBox="0 0 1120 458" role="img" aria-labelledby="title desc">
 <title id="title">Research Terrain by fooSynaptic</title>
-<desc id="desc">An arcade explorer follows a path through an isometric forest to the post-training station. Other landmarks mark inference, architecture and causality.</desc>
+<desc id="desc">An arcade explorer follows a path through an isometric forest to the post-training station. Other landmarks mark inference, architecture and causality. I’m fooSynaptic, a machine learning engineer. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.</desc>
 <defs>
 <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M10 12h4m-2-2v4" fill="none" stroke="#dcd5e5" stroke-width="1.1"/></pattern>
 <linearGradient id="fade"><stop stop-color="#f6f3ef"/><stop offset=".44" stop-color="#f6f3ef"/><stop offset=".62" stop-color="#f6f3ef" stop-opacity="0"/></linearGradient>
@@ -28,7 +28,7 @@
 @keyframes ping{0%,68%{opacity:0;transform:scale(.6)}70%{opacity:1}89%,100%{opacity:0;transform:scale(2.7)}}
 </style>
 </defs>
-<rect width="1120" height="338" rx="14" fill="#f6f3ef"/>
+<rect width="1120" height="458" rx="16" fill="#f6f3ef"/>
 <ellipse cx="800" cy="166" rx="320" ry="166" fill="url(#halo)"/>
 <rect x="455" y="8" width="653" height="322" fill="url(#dots)"/>
 <rect x="411" width="475" height="338" fill="url(#fade)"/>
@@ -226,4 +226,10 @@
 <g transform="translate(537 73)"><path d="M0 34l0 25" stroke="#92889c" stroke-width="2"/><rect x="-62.5" y="0" width="125" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Causality</text></g>
 <g transform="translate(618 157)"><path d="M0 34l-22 24" stroke="#92889c" stroke-width="2"/><rect x="-66" y="0" width="132" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Inference</text></g>
 <g transform="translate(330.5 218)"><path d="M0 34l0 18" stroke="#92889c" stroke-width="2"/><rect x="-79.5" y="0" width="159" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Architecture</text></g>
-</g></svg>
+</g>
+<path d="M44 338H1076" stroke="#d8d2df" stroke-width="1.5"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#1a1823">
+  <text x="44" y="383">I’m <tspan font-weight="700">fooSynaptic</tspan>, a machine learning engineer. I build LLM post-training pipelines</text>
+  <text x="44" y="421">and optimize inference so applications can make decisions in milliseconds.</text>
+</g>
+</svg>
