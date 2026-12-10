@@ -39,7 +39,7 @@ With [jev-any-llm](https://github.com/fooSynaptic/jev-any-llm), a trained layer-
 
 ## Merged upstream
 
-- [vLLM #62224](https://github.com/vllm-project/vllm/pull/62224) · [Co-author](https://github.com/vllm-project/vllm/commit/7dc1705433e01e5c465547234a0d908d74055756) — Apply text-only LoRA adapters to multimodal models.
+- **vLLM** — I proposed a fix for loading text-only LoRA adapters on multimodal models in [#49464](https://github.com/vllm-project/vllm/pull/49464) and revised it in [#49525](https://github.com/vllm-project/vllm/pull/49525). The [merged fix, #62224](https://github.com/vllm-project/vllm/pull/62224), builds on that work.
 - [voicebox #955](https://github.com/jamiepine/voicebox/pull/955) — Encode voice prompts in inference mode.
 - [multitail #72](https://github.com/folkertvanheusden/multitail/pull/72) — Fold progress updates into training logs.
 
