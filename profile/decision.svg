@@ -1,33 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="408" viewBox="0 0 900 408" role="img" aria-labelledby="title desc">
-<title id="title">LLM decisions in 12 ms</title><desc id="desc">On AG News, a trained layer-8 classifier made decisions 42.5× faster than free-text generation. Accuracy rose from 87.05% to 91.73%. Decision speed and accuracy on AG News. Layer 8 takes 12.04 ms per decision versus 511.05 ms for generation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
+<title id="title">Decision speed and accuracy on AG News</title><desc id="desc">Layer 8 takes 12.04 ms per decision versus 511.05 ms for generation.</desc>
 <style>
 text{font-family:"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#f0f2f5;--muted:#b2bac4;--grid:#47505c;--purple:#b79aff;--teal:#5ed1c1;--rust:#ff976e;--track:#38414c}
+  .original-plot{filter:invert(1) hue-rotate(180deg)}
+}
 @media (prefers-reduced-motion:no-preference){
 .bar{animation:grow 6s ease-in-out infinite}@keyframes grow{0%{transform:scaleX(0)}34%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}
 }
 </style>
-<rect width="900" height="408" fill="#f6f3ef" rx="14"/>
-<text x="31" y="38" font-size="15" font-weight="700" fill="#6142b3" letter-spacing="1.3">JEV-ANY-LLM  /  INFERENCE</text>
-<text x="29" y="82" font-size="37" letter-spacing="-.8" style="font-family:Georgia,'Times New Roman',serif" fill="#1a1823">LLM decisions in 12 ms</text>
-<text x="31" y="118" font-size="21" fill="#1a1823" font-weight="400" text-anchor="start">On AG News, a trained layer-8 classifier made decisions 42.5× faster than</text>
-<text x="31" y="147" font-size="21" fill="#1a1823" font-weight="400" text-anchor="start">free-text generation. Accuracy rose from 87.05% to 91.73%.</text>
-<g transform="translate(28 171) scale(0.9377777777777778)">
-<rect width="900" height="222" fill="#fff" stroke="#d8d2df" stroke-width="1.066350710900474" rx="10.663507109004739"/>
-<text x="31" y="40" font-size="27" fill="#1a1823" font-weight="650" text-anchor="start">LLM decisions on AG News</text>
-<text x="31" y="69" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Qwen3.5-4B  ·  Free-text generation vs. a trained layer-8 classifier</text>
-<text x="33" y="111" font-size="21" fill="#1a1823" font-weight="650" text-anchor="start">Latency</text>
-<text x="33" y="149" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Free text</text>
-<rect x="129" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 135)"><rect class="bar" width="189.678" height="16" rx="2" fill="#6142b3"/></g>
-<text x="434" y="149" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">511.05 ms</text>
-<text x="33" y="191" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Layer 8</text>
-<rect x="129" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(129 177)"><rect class="bar" width="4.469" height="16" rx="2" fill="#08726b"/></g>
-<text x="434" y="191" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">12.04 ms</text>
-<text x="468" y="111" font-size="21" fill="#1a1823" font-weight="650" text-anchor="start">Accuracy</text>
-<text x="468" y="149" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Free text</text>
-<rect x="564" y="135" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 135)"><rect class="bar" width="168.006" height="16" rx="2" fill="#6142b3"/></g>
-<text x="869" y="149" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">87.05%</text>
-<text x="468" y="191" font-size="18" fill="#514e60" font-weight="400" text-anchor="start">Layer 8</text>
-<rect x="564" y="177" width="193" height="16" rx="3" fill="#efedf4"/><g transform="translate(564 177)"><rect class="bar" width="177.039" height="16" rx="2" fill="#08726b"/></g>
-<text x="869" y="191" font-size="19" fill="#1a1823" font-weight="600" text-anchor="end">91.73%</text>
-</g>
+<text x="31" y="40" font-size="27" fill="var(--ink, #1a1823)" font-weight="650" text-anchor="start">LLM decisions on AG News</text>
+<text x="31" y="69" font-size="18" fill="var(--muted, #514e60)" font-weight="400" text-anchor="start">Qwen3.5-4B  ·  Free-text generation vs. a trained layer-8 classifier</text>
+<text x="33" y="111" font-size="21" fill="var(--ink, #1a1823)" font-weight="650" text-anchor="start">Latency</text>
+<text x="33" y="149" font-size="18" fill="var(--muted, #514e60)" font-weight="400" text-anchor="start">Free text</text>
+<rect x="129" y="135" width="193" height="16" rx="3" fill="var(--track, #efedf4)"/><g transform="translate(129 135)"><rect class="bar" width="189.678" height="16" rx="2" fill="var(--purple, #6142b3)"/></g>
+<text x="434" y="149" font-size="19" fill="var(--ink, #1a1823)" font-weight="600" text-anchor="end">511.05 ms</text>
+<text x="33" y="191" font-size="18" fill="var(--muted, #514e60)" font-weight="400" text-anchor="start">Layer 8</text>
+<rect x="129" y="177" width="193" height="16" rx="3" fill="var(--track, #efedf4)"/><g transform="translate(129 177)"><rect class="bar" width="4.469" height="16" rx="2" fill="var(--teal, #08726b)"/></g>
+<text x="434" y="191" font-size="19" fill="var(--ink, #1a1823)" font-weight="600" text-anchor="end">12.04 ms</text>
+<text x="468" y="111" font-size="21" fill="var(--ink, #1a1823)" font-weight="650" text-anchor="start">Accuracy</text>
+<text x="468" y="149" font-size="18" fill="var(--muted, #514e60)" font-weight="400" text-anchor="start">Free text</text>
+<rect x="564" y="135" width="193" height="16" rx="3" fill="var(--track, #efedf4)"/><g transform="translate(564 135)"><rect class="bar" width="168.006" height="16" rx="2" fill="var(--purple, #6142b3)"/></g>
+<text x="869" y="149" font-size="19" fill="var(--ink, #1a1823)" font-weight="600" text-anchor="end">87.05%</text>
+<text x="468" y="191" font-size="18" fill="var(--muted, #514e60)" font-weight="400" text-anchor="start">Layer 8</text>
+<rect x="564" y="177" width="193" height="16" rx="3" fill="var(--track, #efedf4)"/><g transform="translate(564 177)"><rect class="bar" width="177.039" height="16" rx="2" fill="var(--teal, #08726b)"/></g>
+<text x="869" y="191" font-size="19" fill="var(--ink, #1a1823)" font-weight="600" text-anchor="end">91.73%</text>
 </svg>

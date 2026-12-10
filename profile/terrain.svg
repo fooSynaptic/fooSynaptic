@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="458" viewBox="0 0 1120 458" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="338" viewBox="0 0 1120 338" role="img" aria-labelledby="title desc">
 <title id="title">Research Terrain by fooSynaptic</title>
-<desc id="desc">An arcade explorer follows a path through an isometric forest to the post-training station. Other landmarks mark inference, architecture and causality. I’m fooSynaptic, a machine learning engineer. I build LLM post-training pipelines and optimize inference so applications can make decisions in milliseconds.</desc>
+<desc id="desc">An arcade explorer follows a path through an isometric forest to the post-training station. Other landmarks mark inference, architecture and causality.</desc>
 <defs>
-<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M10 12h4m-2-2v4" fill="none" stroke="#dcd5e5" stroke-width="1.1"/></pattern>
-<linearGradient id="fade"><stop stop-color="#f6f3ef"/><stop offset=".44" stop-color="#f6f3ef"/><stop offset=".62" stop-color="#f6f3ef" stop-opacity="0"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#e0daee"/><stop offset="1" stop-color="#f6f3ef"/></radialGradient>
 <path id="tile" d="M0-14.8 29.5 0 0 14.8 -29.5 0Z" stroke="#465e49" stroke-width="1.1"/>
 <g id="pine"><ellipse cx="2" cy="1" rx="12" ry="5" fill="#263b30"/><path fill="#705b3d" d="M-2-12h4V2h-4z"/>
 <path fill="#638660" d="M-13-7 0-30V-3Z"/><path fill="#395e49" d="M0-30 13-8 0-3Z"/>
@@ -15,6 +12,11 @@
 <g id="cube"><path fill="#f0e7c4" d="M-12-9 0-15 12-9 0-3Z"/><path fill="#bec7a7" d="M-12-9 0-3V6L-12 0Z"/><path fill="#405649" d="M0-3 12-9V0L0 6Z"/></g>
 <path id="track" d="M183 195.4L212.5 180.6L183 165.8L212.5 151L242 136.2L271.5 121.4L301 136.2L330.5 121.4"/>
 <style>
+@media (prefers-color-scheme:dark){
+  .wordmark{fill:#f0f2f5}
+  .accent{fill:#b79aff}
+  .brand-diamond{stroke:#b79aff}
+}
 .runner{transform:translate(183px,165.8px)}
 @media (prefers-reduced-motion:no-preference){
 .runner{animation:walk 6.8s linear infinite}
@@ -28,14 +30,10 @@
 @keyframes ping{0%,68%{opacity:0;transform:scale(.6)}70%{opacity:1}89%,100%{opacity:0;transform:scale(2.7)}}
 </style>
 </defs>
-<rect width="1120" height="458" rx="16" fill="#f6f3ef"/>
-<ellipse cx="800" cy="166" rx="320" ry="166" fill="url(#halo)"/>
-<rect x="455" y="8" width="653" height="322" fill="url(#dots)"/>
-<rect x="411" width="475" height="338" fill="url(#fade)"/>
-<g transform="translate(57 51)" fill="#6142b3"><path d="M0-12 12 0 0 12 -12 0Z" fill="none" stroke="#6142b3" stroke-width="2.5"/><path d="M0-6 6 0 0 6 -6 0Z"/></g>
-<text x="82" y="59" fill="#1a1823" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="-.8">fooSynaptic</text>
-<text x="41" y="173" fill="#1a1823" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="102" letter-spacing="-6.3">Research</text>
-<text x="44" y="269" fill="#6142b3" font-family="Georgia,Times New Roman,serif" font-style="italic" font-size="118" letter-spacing="-7">Terrain.</text>
+<g transform="translate(57 51)" fill="#6142b3"><path class="brand-diamond" d="M0-12 12 0 0 12 -12 0Z" fill="none" stroke="#6142b3" stroke-width="2.5"/><path class="accent" d="M0-6 6 0 0 6 -6 0Z"/></g>
+<text class="wordmark" x="82" y="59" fill="#1a1823" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="-.8">fooSynaptic</text>
+<text class="wordmark" x="41" y="173" fill="#1a1823" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="102" letter-spacing="-6.3">Research</text>
+<text class="accent" x="44" y="269" fill="#6142b3" font-family="Georgia,Times New Roman,serif" font-style="italic" font-size="118" letter-spacing="-7">Terrain.</text>
 <g transform="translate(489 -2) scale(.795)">
 <g style="filter:hue-rotate(133deg) saturate(.88) contrast(1.12)">
 <g transform="translate(360 77)"><use xlink:href="#tile" fill="#51694f"/><path d="M-5.5 0.7l3-2M-4.6 -1.9l3-2M-10.2 -5l3-2" stroke="#879a74" fill="none"/></g>
@@ -226,10 +224,5 @@
 <g transform="translate(537 73)"><path d="M0 34l0 25" stroke="#92889c" stroke-width="2"/><rect x="-62.5" y="0" width="125" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Causality</text></g>
 <g transform="translate(618 157)"><path d="M0 34l-22 24" stroke="#92889c" stroke-width="2"/><rect x="-66" y="0" width="132" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Inference</text></g>
 <g transform="translate(330.5 218)"><path d="M0 34l0 18" stroke="#92889c" stroke-width="2"/><rect x="-79.5" y="0" width="159" height="34" rx="4" fill="#fffefa" stroke="#b9aec8"/><text text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold" y="24" fill="#272339">Architecture</text></g>
-</g>
-<path d="M44 338H1076" stroke="#d8d2df" stroke-width="1.5"/>
-<g font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#1a1823">
-  <text x="44" y="383">I’m <tspan font-weight="700">fooSynaptic</tspan>, a machine learning engineer. I build LLM post-training pipelines</text>
-  <text x="44" y="421">and optimize inference so applications can make decisions in milliseconds.</text>
 </g>
 </svg>
