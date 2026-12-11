@@ -1,7 +1,7 @@
 // Build self-contained SVGs from the live portfolio sources. No network access required.
 // Requires Node.js and Python 3 with Pillow.
 // Usage: node tools/profile-charts.mjs /path/to/site/portfolio
-import { readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -174,6 +174,7 @@ function inference(){
   }
   chart('decision',222,'Decision speed and accuracy on AG News','Layer 8 takes 12.04 ms per decision versus 511.05 ms for generation.',body,'.bar{animation:grow 6s ease-in-out infinite}@keyframes grow{0%{transform:scaleX(0)}34%,96%{transform:scaleX(1)}100%{transform:scaleX(0)}}');
 }
+copyFileSync(join(src, 'reports/infer-or-recall/fresh-budget.svg'), new URL('../profile/fresh-budget.svg', import.meta.url));
 recall();
 sao();
 policy();

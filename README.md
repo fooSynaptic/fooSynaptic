@@ -6,11 +6,11 @@ I’m **fooSynaptic**, a machine learning engineer. I build LLM post-training pi
 
 ## [Choosing an LLM post-training strategy](https://foosynaptic.github.io/reports/infer-or-recall/)
 
-Can a model apply a rule to a new case, or must it recall a fact? I compared LoRA and full fine-tuning across **421 original runs and 8 follow-up runs**.
+Can a model apply a rule to a new case, or must it recall a fact? Across **489 training fits**, I compared how LoRA and full fine-tuning handle both. On 15 fresh tables of 1,024 facts, low-rate LoRA cleared 99% test accuracy in **23/30** fits. Retrying on a low development score raised that to **27/30** at **4.15 GPUh** per delivery. Full fine-tuning reached **30/30** at **15.97 GPUh**. These are interim results from the first 15 of 100 planned tables.
 
-[![At 99% accuracy, LoRA passes in 3 of 8 runs at the original learning rate and 6 of 8 at the lower rate. Full fine-tuning passes in all 8.](./profile/reliability.svg)](https://foosynaptic.github.io/?project=alignment#reliability-curve)
+[![How many deliveries passed within budget? LoRA 23/30, LoRA-first 27/30 and Full-FT 30/30.](./profile/fresh-budget.svg)](https://foosynaptic.github.io/reports/infer-or-recall/#fresh-tables)
 
-[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Explore rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Compare reliability and cost](https://foosynaptic.github.io/reports/infer-or-recall/#delivery)
+[Explore individual runs](https://foosynaptic.github.io/reports/infer-or-recall/#run-atlas) · [Explore rule transfer](https://foosynaptic.github.io/reports/infer-or-recall/#transfer) · [Explore fresh-table delivery costs](https://foosynaptic.github.io/reports/infer-or-recall/#fresh-tables)
 
 ## Selected work
 

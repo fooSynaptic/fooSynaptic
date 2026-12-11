@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="336" viewBox="0 0 700 336" role="img" aria-labelledby="title desc">
+<title id="title">How many deliveries cleared 99% within budget?</title>
+<desc id="desc">Observed successes on 30 pairs across 15 fresh tables. At 19 GPU hours per delivery, LoRA passed 23, the gated fallback passed 27 and full fine-tuning passed 30.</desc>
+<style>
+svg{--text:#211c2a;--muted:#5c5665;--grid:#d2cdd8;--lora:#6142b3;--gate:#08726b;--full:#aa4124}
+text{font-family:system-ui,sans-serif;fill:var(--text);font-variant-numeric:tabular-nums}
+.minor{fill:var(--muted);font-size:16px}.base,.grid{stroke:var(--grid);fill:none}.grid{stroke-dasharray:3 5}
+@media(prefers-color-scheme:dark){svg{--text:#eff1f5;--muted:#b4bdca;--grid:#525960;--lora:#ba9aff;--gate:#61d2c4;--full:#ffa689}}
+@media(prefers-reduced-motion:no-preference){.trace{stroke-dasharray:1;animation:draw 9s ease-out infinite}.inspecting .trace{animation:none}@keyframes draw{0%,7%{stroke-dashoffset:1}59%,100%{stroke-dashoffset:0}}}
+</style>
+<text x="14" y="30" font-size="23" font-weight="650">How many deliveries cleared 99% within budget?</text>
+<text x="14" y="55" class="minor">15 fresh fact tables · two seeds per table</text>
+<path class="grid" d="M136.0 72V275"/><text class="minor" x="136.0" y="299" text-anchor="middle">0</text>
+<path class="grid" d="M258.89 72V275"/><text class="minor" x="258.89" y="299" text-anchor="middle">5</text>
+<path class="grid" d="M381.79 72V275"/><text class="minor" x="381.79" y="299" text-anchor="middle">10</text>
+<path class="grid" d="M504.68 72V275"/><text class="minor" x="504.68" y="299" text-anchor="middle">15</text>
+<path class="grid" d="M603.0 72V275"/><text class="minor" x="603.0" y="299" text-anchor="middle">19</text>
+<g data-buckets="8 8 8 8 8 8 8 8 8 8 8 8 9 9 9 9 9 9 9 9 9 9 12">
+<text class="series-name" x="14" y="107" font-weight="600" font-size="19">LoRA r16</text>
+<text class="series-count" x="682" y="107" text-anchor="end" font-size="21" font-weight="680" style="fill:var(--lora)">23/30</text>
+<path class="base" d="M136 127H603"/><path d="M136 127 H185.16V107.68 H191.3V91.58 H209.74V89.97 H603" stroke="var(--lora)" fill="none" stroke-width="3" opacity=".35"/>
+<path class="trace" d="M136 127 H185.16V107.68 H191.3V91.58 H209.74V89.97 H603" pathLength="1" fill="none" stroke="var(--lora)" stroke-width="3.5" stroke-linejoin="round"/></g>
+<g data-buckets="8 8 8 8 8 8 8 8 8 8 8 8 9 9 9 9 9 9 9 9 9 9 12 71 72 72 73">
+<text class="series-name" x="14" y="178" font-weight="600" font-size="19">LoRA-first</text>
+<text class="series-count" x="682" y="178" text-anchor="end" font-size="21" font-weight="680" style="fill:var(--gate)">27/30</text>
+<path class="base" d="M136 198H603"/><path d="M136 198 H185.16V178.68 H191.3V162.58 H209.74V160.97 H572.28V159.36 H578.42V156.14 H584.57V154.53 H603" stroke="var(--gate)" fill="none" stroke-width="3" opacity=".35"/>
+<path class="trace" d="M136 198 H185.16V178.68 H191.3V162.58 H209.74V160.97 H572.28V159.36 H578.42V156.14 H584.57V154.53 H603" pathLength="1" fill="none" stroke="var(--gate)" stroke-width="3.5" stroke-linejoin="round"/></g>
+<g data-buckets="63 63 63 63 63 63 63 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 64 65 65 65 65 65 68 71">
+<text class="series-name" x="14" y="249" font-weight="600" font-size="19">Full-FT</text>
+<text class="series-count" x="682" y="249" text-anchor="end" font-size="21" font-weight="680" style="fill:var(--full)">30/30</text>
+<path class="base" d="M136 269H603"/><path d="M136 269 H523.12V257.73 H529.26V231.97 H535.41V223.92 H553.84V222.31 H572.28V220.70 H603" stroke="var(--full)" fill="none" stroke-width="3" opacity=".35"/>
+<path class="trace" d="M136 269 H523.12V257.73 H529.26V231.97 H535.41V223.92 H553.84V222.31 H572.28V220.70 H603" pathLength="1" fill="none" stroke="var(--full)" stroke-width="3.5" stroke-linejoin="round"/></g>
+<line class="base" id="budget-axis" x1="136" x2="603" y1="277" y2="277"/>
+<g id="budget-guide" transform="translate(603 0)"><path d="M0 72V275" stroke="var(--muted)" stroke-dasharray="3 5" opacity=".7"/></g>
+<text class="minor" x="370" y="325" text-anchor="middle">Training + development GPU hours per delivery</text></svg>
