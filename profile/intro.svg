@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="864" height="394" viewBox="0 0 864 394" role="img" aria-labelledby="title desc">
   <title id="title">fooSynaptic</title>
-  <desc id="desc">fooSynaptic. I’m a machine learning engineer working on Game AI. I started in natural language processing, then built systems for content recommendations and ad ranking. My research focuses on large language models and reinforcement learning. I study how models learn from feedback and how reliably they apply what they learn. Open source. EasyRec Collaborator. Recommender systems and training pipelines. vLLM. I co-authored a fix for loading text-only LoRA adapters in multimodal models. Selected research.</desc>
+  <desc id="desc">fooSynaptic. I’m a machine learning engineer working on Game AI. I started in natural language processing, then built systems for content recommendations and ad ranking. I build training and evaluation pipelines for large language models and reinforcement learning. I test how well they work on new data and what they cost. Open source. EasyRec Collaborator. Recommender systems and training pipelines. vLLM. I co-authored a fix for loading text-only LoRA adapters in multimodal models. Selected research.</desc>
   <style>
     text { font-family: Arial, "Liberation Sans", sans-serif; fill: #474453; }
     .serif { font-family: Georgia, "Times New Roman", serif; fill: #1a1823; letter-spacing: -.035em; }
@@ -17,9 +17,9 @@
   <text x="36" y="168" font-size="16">I’m a machine learning engineer working on <tspan class="em">Game AI</tspan>.</text>
   <text x="36" y="192" font-size="16">I started in natural language processing, then built</text>
   <text x="36" y="216" font-size="16">systems for content recommendations and ad ranking.</text>
-  <text x="36" y="251" font-size="16">My research focuses on <tspan class="em">large language models and</tspan></text>
-  <text x="36" y="275" font-size="16"><tspan class="em">reinforcement learning</tspan>. I study how models learn from</text>
-  <text x="36" y="299" font-size="16">feedback and how reliably they apply what they learn.</text>
+  <text x="36" y="251" font-size="16">I build training and evaluation pipelines for <tspan class="em">large</tspan></text>
+  <text x="36" y="275" font-size="16"><tspan class="em">language models and reinforcement learning</tspan>. I test</text>
+  <text x="36" y="299" font-size="16">how well they work on new data and what they cost.</text>
   <path d="M533 89V300" stroke="#d6d1d6"/>
   <text x="560" y="107" font-size="11" class="mono label">OPEN SOURCE</text>
   <text x="560" y="144" font-size="22" class="serif">EasyRec Collaborator</text>
